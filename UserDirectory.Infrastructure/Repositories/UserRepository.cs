@@ -7,6 +7,7 @@ using System.Threading.Tasks;
 using UserDirectory.Application.Data;
 using UserDirectory.Application.Interfaces.Repositories;
 using UserDirectory.Core.Models;
+using UserDirectory.Infrastructure.Repositories.Interfaces;
 
 namespace UserDirectory.Application.Repositories
 {
